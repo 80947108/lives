@@ -1,30 +1,28 @@
-#  2026-11-29 02:14:19
+#  2026-11-30 02:41:51
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    '0472.org',   # SPEED=12.80X
-    '218.84.12.186:8001',   # SPEED=11.22X
-    'ali-xwl.cztv.com',   # SPEED=11.11X
-    'srs.iyb983.cn:443',   # SPEED=8.96X
-    'ali-m-l.cztv.com:80',   # SPEED=8.51X
-    'live.jinchuanrmt.com:90',   # SPEED=8.48X
-    'srs.iyb983.cn',   # SPEED=8.37X
-    'ali-vl.cztv.com',   # SPEED=7.75X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=6.59X
-    'ali-m-l.cztv.com',   # SPEED=5.85X
-    'live.zohi.tv:80',   # SPEED=5.61X
-    'live.zohi.tv',   # SPEED=5.33X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=4.72X
-    'l.cztvcloud.com',   # SPEED=3.88X
-    'play1-qk.nmtv.cn',   # SPEED=3.22X
-    'tencentplaybusiness.gztv.com',   # SPEED=3.21X
-    'live.metshop.top',   # SPEED=3.05X
-    'tencentplay.gztv.com',   # SPEED=2.98X
-    '8.134.101.151',   # SPEED=2.76X
-    '182.150.115.21:8030',   # SPEED=2.72X
-    '221.7.175.154:8445',   # SPEED=2.04X
-    'liveout.xntv.tv',   # SPEED=1.70X
-    'bd-xwl.cztv.com',   # SPEED=1.53X
+    'english-livetx.cgtn.com',   # SPEED=18.10X
+    '218.84.12.186:8001',   # SPEED=13.13X
+    'txmov2.a.kwimgs.com',   # SPEED=11.10X
+    'srs.iyb983.cn:443',   # SPEED=10.17X
+    'ali-xwl.cztv.com',   # SPEED=9.09X
+    'live.jinchuanrmt.com:90',   # SPEED=8.71X
+    'ali-m-l.cztv.com:80',   # SPEED=7.10X
+    'ali-m-l.cztv.com',   # SPEED=5.44X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=5.35X
+    'live.zohi.tv:80',   # SPEED=4.90X
+    'live.zohi.tv',   # SPEED=4.71X
+    'tencentplay.gztv.com',   # SPEED=4.51X
+    'play1-qk.nmtv.cn',   # SPEED=3.56X
+    'l.cztvcloud.com',   # SPEED=3.49X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=3.45X
+    'live.metshop.top',   # SPEED=3.15X
+    'tencentplaybusiness.gztv.com',   # SPEED=2.97X
+    '182.150.115.21:8030',   # SPEED=2.68X
+    '8.134.101.151',   # SPEED=2.48X
+    '221.7.175.154:8445',   # SPEED=1.69X
+    'liveout.xntv.tv',   # SPEED=1.66X
 ]
