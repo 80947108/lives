@@ -1,32 +1,29 @@
-#  2026-12-06 02:46:34
+#  2026-12-07 02:44:00
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    '218.84.12.186:8001',   # SPEED=14.80X
-    'txmov2.a.kwimgs.com',   # SPEED=10.00X
-    'ali-vl.cztv.com',   # SPEED=9.17X
-    'live.jinchuanrmt.com:90',   # SPEED=8.14X
-    'english-livetx.cgtn.com',   # SPEED=8.03X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=7.77X
-    '0472.org',   # SPEED=7.76X
-    'ali-xwl.cztv.com',   # SPEED=7.14X
-    'srs.iyb983.cn',   # SPEED=7.06X
-    'ali-m-l.cztv.com',   # SPEED=6.87X
-    'live.zohi.tv:80',   # SPEED=6.10X
-    'live.zohi.tv',   # SPEED=5.28X
-    'hls-qhmh.lanzhousobey.cn',   # SPEED=4.56X
+    '218.84.12.186:8001',   # SPEED=13.20X
+    'live.jinchuanrmt.com:90',   # SPEED=10.43X
+    'ali-xwl.cztv.com',   # SPEED=9.70X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=7.47X
+    'l.cztvcloud.com',   # SPEED=6.23X
+    'ali-m-l.cztv.com:80',   # SPEED=6.23X
+    'live.zohi.tv',   # SPEED=6.05X
+    'hls-qhmh.lanzhousobey.cn',   # SPEED=5.83X
+    '8.138.7.223',   # SPEED=4.69X
     '8.134.101.151',   # SPEED=4.42X
-    'ali-m-l.cztv.com:80',   # SPEED=3.40X
-    'l.cztvcloud.com',   # SPEED=3.36X
-    'tencentplay.gztv.com',   # SPEED=3.19X
-    'play1-qk.nmtv.cn',   # SPEED=3.00X
-    '8.138.7.223',   # SPEED=2.69X
-    '182.150.115.21:8030',   # SPEED=2.57X
-    'live.metshop.top',   # SPEED=2.51X
-    '221.7.175.154:8445',   # SPEED=2.39X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=1.91X
-    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.64X
-    '119.39.9.8:9901',   # SPEED=1.52X
+    'live.zohi.tv:80',   # SPEED=4.34X
+    'ali-m-l.cztv.com',   # SPEED=4.07X
+    'play1-qk.nmtv.cn',   # SPEED=3.93X
+    '182.150.115.21:8030',   # SPEED=3.74X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=3.47X
+    'tencentplay.gztv.com',   # SPEED=3.26X
+    'tencentplaybusiness.gztv.com',   # SPEED=3.18X
+    '120.76.248.139',   # SPEED=2.72X
+    '221.7.175.154:8445',   # SPEED=1.99X
+    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.71X
+    'bd-xwl.cztv.com',   # SPEED=1.57X
+    'tv.zimtv.cn',   # SPEED=1.51X
 ]
