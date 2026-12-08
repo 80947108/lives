@@ -1,25 +1,31 @@
-#  2026-12-08 07:49:00
+#  2026-12-09 05:56:37
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    '218.84.12.186:8001',   # SPEED=12.53X
-    'ali-vl.cztv.com',   # SPEED=6.78X
-    'live.jinchuanrmt.com:90',   # SPEED=5.35X
-    'srs.iyb983.cn',   # SPEED=5.23X
-    'srs.iyb983.cn:443',   # SPEED=4.74X
-    'ali-m-l.cztv.com:80',   # SPEED=4.23X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=4.06X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=4.03X
-    'l.cztvcloud.com',   # SPEED=4.00X
-    '120.76.248.139',   # SPEED=3.70X
-    '182.150.115.21:8030',   # SPEED=3.35X
-    'tencentplay.gztv.com',   # SPEED=2.66X
-    'ali-m-l.cztv.com',   # SPEED=2.49X
-    '8.138.7.223',   # SPEED=1.90X
-    '8.134.101.151',   # SPEED=1.83X
-    '119.39.9.8:9901',   # SPEED=1.73X
-    'tv.zimtv.cn',   # SPEED=1.53X
-    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.52X
+    '0472.org',   # SPEED=17.87X
+    'txmov2.a.kwimgs.com',   # SPEED=14.83X
+    '218.84.12.186:8001',   # SPEED=12.50X
+    'ali-xwl.cztv.com',   # SPEED=11.73X
+    'ali-vl.cztv.com',   # SPEED=10.96X
+    'english-livetx.cgtn.com',   # SPEED=10.76X
+    'ali-m-l.cztv.com:80',   # SPEED=10.65X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=9.13X
+    'live.jinchuanrmt.com:90',   # SPEED=6.96X
+    'ali-m-l.cztv.com',   # SPEED=6.37X
+    '8.134.101.151',   # SPEED=5.88X
+    'l.cztvcloud.com',   # SPEED=4.99X
+    'live.zohi.tv',   # SPEED=4.74X
+    'live.zohi.tv:80',   # SPEED=4.61X
+    '120.76.248.139',   # SPEED=3.97X
+    'tencentplay.gztv.com',   # SPEED=3.89X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=3.88X
+    'hls-qhmh.lanzhousobey.cn',   # SPEED=3.81X
+    '182.150.115.21:8030',   # SPEED=3.69X
+    'play1-qk.nmtv.cn',   # SPEED=2.44X
+    '221.7.175.154:8445',   # SPEED=2.16X
+    'bd-xwl.cztv.com',   # SPEED=2.13X
+    'tv.zimtv.cn',   # SPEED=1.64X
+    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.55X
 ]
