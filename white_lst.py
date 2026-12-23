@@ -1,32 +1,30 @@
-#  2026-12-23 01:32:40
+#  2026-12-24 01:14:45
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    'txmov2.a.kwimgs.com',   # SPEED=20.80X
-    '0472.org',   # SPEED=10.31X
-    'ali-vl.cztv.com',   # SPEED=8.69X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=8.07X
-    'live.jinchuanrmt.com:90',   # SPEED=7.94X
-    'srs.iyb983.cn:443',   # SPEED=7.33X
-    'ali-m-l.cztv.com:80',   # SPEED=6.56X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=6.24X
-    'ali-xwl.cztv.com',   # SPEED=5.15X
-    'srs.iyb983.cn',   # SPEED=4.99X
-    'ali-m-l.cztv.com',   # SPEED=4.86X
-    'live.zohi.tv:80',   # SPEED=4.52X
-    'live.zohi.tv',   # SPEED=4.27X
-    '8.138.7.223',   # SPEED=4.26X
-    '120.76.248.139',   # SPEED=3.71X
-    '182.150.115.21:8030',   # SPEED=3.33X
-    'tencentplay.gztv.com',   # SPEED=3.27X
-    'l.cztvcloud.com',   # SPEED=2.99X
-    'live.metshop.top',   # SPEED=2.72X
-    'bp-resource-dfl.bestv.cn',   # SPEED=2.58X
-    'play1-qk.nmtv.cn',   # SPEED=2.05X
-    '221.7.175.154:8445',   # SPEED=1.93X
-    '8.134.101.151',   # SPEED=1.70X
-    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.65X
-    'tv.zimtv.cn',   # SPEED=1.60X
+    'english-livetx.cgtn.com',   # SPEED=11.77X
+    'txmov2.a.kwimgs.com',   # SPEED=10.29X
+    'jwcdnqx.hebyun.com.cn',   # SPEED=9.37X
+    'ali-vl.cztv.com',   # SPEED=9.01X
+    'live.jinchuanrmt.com:90',   # SPEED=7.88X
+    'srs.iyb983.cn',   # SPEED=7.69X
+    'ali-xwl.cztv.com',   # SPEED=7.32X
+    'srs.iyb983.cn:443',   # SPEED=7.25X
+    'ali-m-l.cztv.com',   # SPEED=5.06X
+    'live.zohi.tv',   # SPEED=4.98X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=4.90X
+    'live.zohi.tv:80',   # SPEED=4.82X
+    '8.138.7.223',   # SPEED=4.62X
+    'l.cztvcloud.com',   # SPEED=4.18X
+    '8.134.101.151',   # SPEED=3.67X
+    '182.150.115.21:8030',   # SPEED=3.47X
+    'tencentplay.gztv.com',   # SPEED=3.18X
+    'play1-qk.nmtv.cn',   # SPEED=2.92X
+    'bp-resource-dfl.bestv.cn',   # SPEED=2.79X
+    'live.metshop.top',   # SPEED=2.69X
+    'tencentplaybusiness.gztv.com',   # SPEED=2.49X
+    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.64X
+    '120.76.248.139',   # SPEED=1.52X
 ]
