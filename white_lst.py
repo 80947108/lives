@@ -1,27 +1,63 @@
-#  2027-01-01 01:52:58
+#  2027-01-02 02:15:43
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    '0472.org',   # SPEED=13.03X
-    'english-livetx.cgtn.com',   # SPEED=12.34X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=10.48X
-    '218.84.12.186:8001',   # SPEED=10.38X
-    'ali-m-l.cztv.com',   # SPEED=9.23X
-    'ali-m-l.cztv.com:80',   # SPEED=6.53X
-    'ali-xwl.cztv.com',   # SPEED=6.24X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=6.18X
-    'live.jinchuanrmt.com:90',   # SPEED=5.77X
-    'live.zohi.tv',   # SPEED=4.67X
-    '8.138.7.223',   # SPEED=4.58X
-    'tencentplay.gztv.com',   # SPEED=4.48X
-    'live.zohi.tv:80',   # SPEED=4.14X
-    'l.cztvcloud.com',   # SPEED=3.68X
+    '198.204.240.250:82',   # SPEED=20.63X
+    '204.12.221.218:8181',   # SPEED=18.77X
+    '173.208.212.130:8181',   # SPEED=17.20X
+    '218.84.12.186:8001',   # SPEED=16.33X
+    '69.30.245.50',   # SPEED=14.33X
+    'english-livetx.cgtn.com',   # SPEED=13.88X
+    'ali-vl.cztv.com',   # SPEED=13.20X
+    '0472.org',   # SPEED=12.85X
+    't.061899.xyz',   # SPEED=12.55X
+    'srs.iyb983.cn:443',   # SPEED=11.61X
+    '107.150.60.122',   # SPEED=11.07X
+    'srs.iyb983.cn',   # SPEED=10.31X
+    'ali-m-l.cztv.com',   # SPEED=10.05X
+    'ali-xwl.cztv.com',   # SPEED=9.89X
+    '63.141.230.178:82',   # SPEED=9.16X
+    '74.91.26.218:82',   # SPEED=9.15X
+    'antvlive.ab5c6921.cdnviet.com',   # SPEED=7.87X
+    'ali-m-l.cztv.com:80',   # SPEED=7.23X
+    '122.152.202.33',   # SPEED=6.91X
+    'live.zohi.tv:80',   # SPEED=6.45X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=6.41X
+    'live.zohi.tv',   # SPEED=5.96X
+    'english-livebkali.cgtn.com',   # SPEED=4.11X
+    'dash2.antik.sk',   # SPEED=4.07X
+    '120.76.248.139',   # SPEED=4.05X
+    'ldocctvwbcdtxy.liveplay.myqcloud.com',   # SPEED=3.85X
+    '222.169.85.8:9901',   # SPEED=3.84X
+    'tencentplay.gztv.com',   # SPEED=3.48X
+    'yncbn.ks-cdn.gitv.tv',   # SPEED=3.47X
     '182.150.115.21:8030',   # SPEED=3.46X
-    'play1-qk.nmtv.cn',   # SPEED=3.42X
-    'tencentplaybusiness.gztv.com',   # SPEED=3.41X
-    'live.metshop.top',   # SPEED=2.86X
-    '8.134.101.151',   # SPEED=2.45X
-    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.58X
+    'ldocctvwbcdbd.a.bdydns.com',   # SPEED=3.43X
+    'tencentplaybusiness.gztv.com',   # SPEED=3.12X
+    'play1-qk.nmtv.cn',   # SPEED=3.02X
+    '8.138.7.223',   # SPEED=2.98X
+    'live.metshop.top',   # SPEED=2.95X
+    '112.27.5.218:9901',   # SPEED=2.89X
+    'live.ottiptv.cc',   # SPEED=2.88X
+    '223.78.65.165:9901',   # SPEED=2.85X
+    'live.jinchuanrmt.com:90',   # SPEED=2.80X
+    '112.123.243.37:50085',   # SPEED=2.79X
+    'home.scanflove.com:7788',   # SPEED=2.56X
+    '124.90.45.52:9901',   # SPEED=2.45X
+    'lbyjlt.vv5678.cn:8880',   # SPEED=2.34X
+    'www.taoli.website:23234',   # SPEED=2.33X
+    'www.huijie5421.cn:8800',   # SPEED=2.33X
+    'joyznm.i234.me:20000',   # SPEED=2.25X
+    'yanshifen.top:8889',   # SPEED=2.24X
+    '120.40.39.246:352',   # SPEED=2.23X
+    'esxi.juzhijian.com:8822',   # SPEED=2.17X
+    'sdray.gicp.net:8822',   # SPEED=2.15X
+    'server.juzhijian.com:8822',   # SPEED=2.12X
+    'vpn.famcloud.top:9878',   # SPEED=2.11X
+    'livepull-tcyzb.sztv.com.cn',   # SPEED=2.04X
+    'event.pull.hebtv.com',   # SPEED=1.85X
+    '219.147.245.238:25480',   # SPEED=1.82X
+    'lxajh.top',   # SPEED=1.72X
 ]
